@@ -1,0 +1,181 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteFooter from './SiteFooter.astro';
+import SiteHeader from './SiteHeader.astro';
+import {
+  pinchpicContent,
+  pinchpicPath,
+  type PinchpicLocale,
+  type PinchpicSection,
+} from '../config/pinchpic';
+import '../styles/posefunity.css';
+
+interface Props {
+  locale: PinchpicLocale;
+  section: PinchpicSection;
+}
+
+const { locale, section } = Astro.props;
+const content = pinchpicContent[locale];
+const page = content[section];
+const isEnglish = locale === 'en';
+const icon = `${import.meta.env.BASE_URL}images/pinchpic/app-icon.png`;
+const emailHref = `mailto:${content.email}?subject=${encodeURIComponent('Pinchpic Support')}`;
+const privacyEmailHref = `mailto:${content.email}?subject=${encodeURIComponent('Pinchpic Privacy')}`;
+const officialLabel = section === 'privacy'
+  ? (isEnglish ? 'Official Privacy Policy' : '官方隐私政策')
+  : (isEnglish ? 'Official Product Support' : '官方产品支持');
+const homeLabel = section === 'privacy'
+  ? (isEnglish ? 'Pinchpic Privacy Policy home' : '捏图 Pinchpic 隐私政策首页')
+  : (isEnglish ? 'Pinchpic Support home' : '捏图 Pinchpic 支持首页');
+const privacyHighlights = isEnglish
+  ? [
+      ['Photos & Video', '100% on-device Metal GPU'],
+      ['Account Required', 'None · Zero cloud uploads'],
+      ['Free-Tier Ads', 'Disclosed · Ad-free with Pro'],
+    ]
+  : [
+      ['图片与视频处理', '100% 本地 Metal GPU'],
+      ['云端上传与账号', '零上传 · 无需注册账号'],
+      ['广告服务', '仅免费版 · 明确披露第三方'],
+    ];
+const supportGuidance = isEnglish
+  ? {
+      title: 'Before contacting us',
+      body: 'Include your Pinchpic version, iOS version, iPhone model, affected feature, and steps to reproduce. Add a screenshot when helpful. Please avoid sending private photos unless necessary.',
+    }
+  : {
+      title: '联系前建议',
+      body: '请注明捏图 Pinchpic 版本、iOS 版本、iPhone 型号、出现问题的功能和复现步骤，并在有帮助时附上截图。除非确有必要，请不要发送私人照片或敏感个人信息。',
+    };
+---
+
+<BaseLayout
+  title={`${page.title} · Pinchpic`}
+  description={page.summary}
+  lang={content.lang}
+  skipLabel={content.skip}
+  alternateLocales={[
+    { lang: 'zh-Hans', href: pinchpicPath(section, 'zh-Hans') },
+    { lang: 'en', href: pinchpicPath(section, 'en') },
+  ]}
+  xDefaultPath={pinchpicPath(section, 'zh-Hans')}
+  productName="Pinchpic"
+  iconPath={icon}
+  socialImagePath={icon}
+  socialImageWidth={1024}
+  socialImageHeight={1024}
+>
+  {section === 'privacy' && <div class="reading-progress" data-reading-progress aria-hidden="true"></div>}
+
+  <SiteHeader
+    currentLocale={locale}
+    availableLocales={['zh-Hans', 'en']}
+    officialLabel={officialLabel}
+    homeLabel={homeLabel}
+    languageMenuLabel={content.nav.language}
+    availableLanguagesLabel={content.nav.language}
+    homeHref={pinchpicPath(section, locale)}
+    section={section}
+    appId="pinchpic"
+    productName="Pinchpic"
+    descriptor="Metal Warp & Motion Studio"
+    iconPath={icon}
+  />
+
+  {section === 'privacy' && (
+    <main id="main-content" class="legal-page">
+      <section class="legal-intro" aria-labelledby="pp-policy-title">
+        <div class="legal-intro__inner">
+          <div class="legal-intro__identity">
+            <img src={icon} alt="" width="64" height="64" />
+            <div><span>捏图 Pinchpic</span><span>{officialLabel}</span></div>
+          </div>
+          <h1 id="pp-policy-title">{content.privacy.title}</h1>
+          <p class="legal-intro__summary">{content.privacy.summary}</p>
+          <div class="legal-intro__meta" aria-label={isEnglish ? 'Policy information' : '政策信息'}>
+            <span>{content.privacy.effective}</span><span aria-hidden="true">·</span><span>{isEnglish ? 'Policy version 1.0' : '政策版本：1.0'}</span>
+          </div>
+          <div class="privacy-facts" aria-label={isEnglish ? 'Privacy highlights' : '隐私摘要'}>
+            {privacyHighlights.map(([label, value]) => <div class="privacy-fact"><span>{label}</span><strong>{value}</strong></div>)}
+          </div>
+        </div>
+      </section>
+
+      <div class="policy-shell"><div class="policy-grid">
+        <aside class="policy-toc" aria-label={content.privacy.contents}>
+          <span class="policy-toc__label">{content.privacy.contents}</span>
+          <nav>{content.privacy.sections.map((item, index) => <a href={`#${item.id}`}><span class="policy-toc__number">{String(index + 1).padStart(2, '0')}</span><span>{item.title}</span></a>)}</nav>
+        </aside>
+        <article class="policy-document">
+          {content.privacy.sections.map((item, index) => (
+            <section class="policy-section" id={item.id}>
+              <div class="policy-section__heading"><span class="policy-section__number">{String(index + 1).padStart(2, '0')}</span><h2>{item.title}</h2></div>
+              <p>{item.body}</p>
+              {item.id === 'ads' && <a class="pf-policy-reference" href={content.adDisclosureUrl} target="_blank" rel="noopener noreferrer">{content.privacy.adLink} ↗</a>}
+              {item.id === 'website' && <a class="pf-policy-reference" href={privacyEmailHref}>{content.privacy.contactAction}: {content.email}</a>}
+            </section>
+          ))}
+        </article>
+      </div></div>
+    </main>
+  )}
+
+  {section === 'support' && (
+    <main id="main-content" class="support-page">
+      <section class="support-intro" aria-labelledby="pp-support-title">
+        <div class="support-intro__inner">
+          <div class="legal-intro__identity">
+            <img src={icon} alt="" width="64" height="64" />
+            <div><span>捏图 Pinchpic</span><span>{officialLabel}</span></div>
+          </div>
+          <h1 id="pp-support-title">{content.support.title}</h1>
+          <p>{content.support.summary}</p>
+        </div>
+      </section>
+
+      <div class="support-shell">
+        <section class="support-contact" aria-labelledby="pp-contact-title">
+          <div><p class="section-kicker">{isEnglish ? 'Support email' : '支持邮箱'}</p><h2 id="pp-contact-title">{content.support.contactTitle}</h2><p>{content.support.contactBody}</p></div>
+          <a class="support-email" href={emailHref}>{content.email}</a>
+        </section>
+        <div class="support-grid">
+          <section id="frequently-asked-questions" class="support-faq" aria-labelledby="pp-faq-title">
+            <h2 id="pp-faq-title">{content.support.faqTitle}</h2>
+            <div class="support-faq__list">{content.support.faqs.map((faq) => <article id={faq.id}><h3>{faq.question}</h3><p>{faq.answer}</p></article>)}</div>
+          </section>
+          <aside class="support-aside">
+            <section class="support-note"><h2>{supportGuidance.title}</h2><p>{supportGuidance.body}</p></section>
+            <section class="support-note"><h2>{content.support.privacyTitle}</h2><p>{content.support.privacyBody}</p><a href={pinchpicPath('privacy', locale)}>{content.support.privacyAction}</a></section>
+          </aside>
+        </div>
+      </div>
+    </main>
+  )}
+
+  <SiteFooter
+    note={content.footer}
+    htmlLang={content.lang}
+    productName="Pinchpic"
+    copyrightName="Raythor Independent Developer"
+    links={[{
+      href: pinchpicPath(section === 'privacy' ? 'support' : 'privacy', locale),
+      label: content.nav[section === 'privacy' ? 'support' : 'privacy'],
+    }]}
+  />
+
+  {section === 'privacy' && <button class="back-to-top" type="button" aria-label={isEnglish ? 'Back to top' : '返回页面顶部'} data-back-to-top>↑</button>}
+  {section === 'privacy' && <script>
+    const progress = document.querySelector<HTMLElement>('[data-reading-progress]');
+    const backToTop = document.querySelector<HTMLButtonElement>('[data-back-to-top]');
+    const updateScrollUI = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = scrollable > 0 ? Math.min(window.scrollY / scrollable, 1) : 0;
+      progress?.style.setProperty('transform', `scaleX(${ratio})`);
+      backToTop?.setAttribute('data-visible', String(window.scrollY > 620));
+    };
+    updateScrollUI();
+    window.addEventListener('scroll', updateScrollUI, { passive: true });
+    backToTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>}
+</BaseLayout>

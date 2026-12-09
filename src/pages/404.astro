@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { privacyPath, supportPath, withBase } from '../config/site';
 import { poseFunityPath } from '../config/posefunity';
+import { pinchpicPath } from '../config/pinchpic';
 
 const products = [
   {
@@ -16,12 +17,18 @@ const products = [
     privacy: poseFunityPath('privacy', 'zh-Hans'),
     support: poseFunityPath('support', 'zh-Hans'),
   },
+  {
+    name: '捏图 Pinchpic',
+    icon: withBase('images/pinchpic/app-icon.png'),
+    privacy: pinchpicPath('privacy', 'zh-Hans'),
+    support: pinchpicPath('support', 'zh-Hans'),
+  },
 ];
 ---
 
 <BaseLayout
   title="页面不存在 · Raythor"
-  description="此页面不存在。前往 PongTrace 或 PoseFunity 的隐私政策与支持页面。"
+  description="此页面不存在。前往 PongTrace、PoseFunity 或 Pinchpic 的隐私政策与支持页面。"
   lang="zh-Hans"
   skipLabel="跳到正文"
   productName="Raythor"

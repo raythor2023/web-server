@@ -17,6 +17,9 @@ const supportRoutes = localizations.map((prefix) => `${prefix}support/pongtrace/
 const poseFunityRoutes = ['privacy/posefunity/', 'support/posefunity/'].flatMap(
   (route) => [route, `en/${route}`],
 );
+const pinchpicRoutes = ['privacy/pinchpic/', 'support/pinchpic/'].flatMap(
+  (route) => [route, `en/${route}`],
+);
 
 const requiredPolicyFacts = [
   '1.2',
@@ -133,12 +136,46 @@ for (const locale of ['', 'en/']) {
   }
 }
 
+for (const route of pinchpicRoutes) {
+  const html = await readFile(new URL(`${route}index.html`, dist), 'utf8');
+  const prefix = route.startsWith('en/') ? 'en/' : '';
+  for (const expected of [
+    'Pinchpic',
+    '<link rel="canonical"',
+    'hreflang="zh-Hans"',
+    'hreflang="en"',
+    `href="/web-server/${prefix}privacy/pinchpic/"`,
+    `href="/web-server/${prefix}support/pinchpic/"`,
+  ]) {
+    if (!html.includes(expected)) throw new Error(`${route} is missing ${expected}`);
+  }
+  if (/<script[^>]+src=["']https?:\/\//i.test(html)) {
+    throw new Error(`${route} unexpectedly loads an external script`);
+  }
+}
+
+for (const locale of ['', 'en/']) {
+  const privacy = await readFile(new URL(`${locale}privacy/pinchpic/index.html`, dist), 'utf8');
+  if (!privacy.includes('developers.google.com/admob/ios/privacy/data-disclosure')) {
+    throw new Error(`${locale}Pinchpic privacy page is missing the ad disclosure`);
+  }
+  if (!privacy.includes('mailto:forray2023@163.com?subject=Pinchpic%20Privacy')) {
+    throw new Error(`${locale}Pinchpic privacy page is missing its contact link`);
+  }
+  const support = await readFile(new URL(`${locale}support/pinchpic/index.html`, dist), 'utf8');
+  if (!support.includes('mailto:forray2023@163.com')) {
+    throw new Error(`${locale}Pinchpic support page is missing the contact link`);
+  }
+}
+
 const notFound = await readFile(new URL('404.html', dist), 'utf8');
 for (const route of [
   'privacy/pongtrace/',
   'support/pongtrace/',
   'privacy/posefunity/',
   'support/posefunity/',
+  'privacy/pinchpic/',
+  'support/pinchpic/',
 ]) {
   if (!notFound.includes(`href="/web-server/${route}"`)) {
     throw new Error(`404 page is missing the ${route} recovery link`);
@@ -149,6 +186,7 @@ if (!notFound.includes('content="noindex,follow"')) {
 }
 
 await access(new URL('images/posefunity/app-icon.png', dist));
+await access(new URL('images/pinchpic/app-icon.png', dist));
 
 const socialCard = new URL('images/pongtrace/social-card.png', dist);
 const socialCardStats = await stat(socialCard);
@@ -160,5 +198,5 @@ const sitemap = join(dist.pathname, 'sitemap-index.xml');
 await access(sitemap);
 
 console.log(
-  `Verified ${privacyRoutes.length} PongTrace privacy pages, ${supportRoutes.length} PongTrace support pages, ${poseFunityRoutes.length} PoseFunity pages, and required public assets.`,
+  `Verified ${privacyRoutes.length} PongTrace privacy pages, ${supportRoutes.length} PongTrace support pages, ${poseFunityRoutes.length} PoseFunity pages, ${pinchpicRoutes.length} Pinchpic pages, and required public assets.`,
 );
