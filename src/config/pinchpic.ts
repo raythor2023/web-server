@@ -22,7 +22,7 @@ export const pinchpicContent = {
     nav: { privacy: '隐私政策', support: '支持', language: '语言' },
     privacy: {
       title: '隐私政策',
-      summary: '本政策说明 捏图 Pinchpic 在提供图片变形、液化精修、动效视频与表情包创作功能时如何处理信息，以及你可以如何管理相关数据与隐私偏好。',
+      summary: '本政策说明 捏图 Pinchpic 在提供图片变形、液化精修、光影色调与动效视频创作功能时如何处理信息，以及你可以如何管理相关数据与隐私偏好。',
       effective: '生效日期：2026 年 12 月 10 日',
       contents: '本页内容',
       sections: [
@@ -143,7 +143,7 @@ export const pinchpicContent = {
     nav: { privacy: 'Privacy Policy', support: 'Support', language: 'Language' },
     privacy: {
       title: 'Privacy Policy',
-      summary: 'This policy explains how Pinchpic handles information when providing photo warping, liquify sculpting, motion video export, and meme creation features, and how you can control your privacy choices.',
+      summary: 'This policy explains how Pinchpic handles information when providing photo warping, liquify sculpting, optical FX, and motion video export features, and how you can control your privacy choices.',
       effective: 'Effective December 10, 2026',
       contents: 'On this page',
       sections: [
