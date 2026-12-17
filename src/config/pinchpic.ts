@@ -23,7 +23,7 @@ export const pinchpicContent = {
     privacy: {
       title: '隐私政策',
       summary: '本政策说明 捏图 Pinchpic 在提供图片变形、液化精修、光影色调与动效视频创作功能时如何处理信息，以及你可以如何管理相关数据与隐私偏好。',
-      effective: '生效日期：2026 年 12 月 10 日',
+      effective: '生效日期：2026 年 12 月 17 日',
       contents: '本页内容',
       sections: [
         {
@@ -44,17 +44,17 @@ export const pinchpicContent = {
         {
           id: 'storage',
           title: '本地草稿与保留期限',
-          body: '你在应用内保存的编辑草稿、缩略图、语言/主题偏好与每日免费 Pro 体验次数记录均保存在你的设备本地应用沙盒中，保留至你主动在“设置 → 清理草稿缓存”中清除、删除单个草稿或卸载应用。开发者无法直接查看或访问保存在你设备上的任何本地内容。',
+          body: '你在应用内保存的编辑草稿、缩略图、语言/主题偏好与每日免费 Pro 体验次数记录均保存在你的设备本地应用沙盒中。你可以在草稿列表中删除单条草稿，或通过卸载应用移除全部本地数据。“设置 → 清理临时导出缓存”仅清理导出过程产生的临时文件，不会删除你的草稿，也不会重置今日的 Pro 体验记录。开发者无法直接查看或访问保存在你设备上的任何本地内容。',
         },
         {
           id: 'purchases',
           title: '应用内购买与订阅结算',
-          body: '捏图 Pinchpic Pro 提供月度订阅与终身买断两种方案，所有购买、续订、恢复购买及退款均通过 Apple App Store（StoreKit 2）安全处理。开发者不会获取或存储你的银行卡号、支付密码或账单地址，仅接收 Apple 提供的匿名交易验证状态以解锁 Pro 权益。',
+          body: '捏图 Pinchpic Pro 提供月度订阅与终身买断两种方案，所有购买、续订、恢复购买及退款均通过 Apple App Store（StoreKit 2）安全处理。开发者不会获取或存储你的银行卡号、支付密码或账单地址，仅接收 Apple 提供的匿名交易验证状态以解锁 Pro 权益。如你已开通月度订阅并升级终身买断，购买终身版不会自动取消原有月度订阅，请前往 Apple 订阅设置关闭自动续费，取消月卡不影响终身权益。',
         },
         {
           id: 'ads',
           title: '广告及第三方处理（仅免费版）',
-          body: '免费版用户在满足频次冷却条件时可能会看到 Google AdMob 提供的开屏广告，用于支持本应用的持续研发；升级为 Pinchpic Pro 会员后将永久移除全部广告，不再请求或展示任何广告。展示广告时，Google Mobile Ads SDK 可能依据设备设置与适用地区处理 IP 地址、设备标识符（如 IDFA，仅在你允许 App 追踪后）、广告展示与互动信息，以及诊断和性能数据。广告服务绝不会接收你导入的照片、相机画面、草稿或编辑内容。有关 Google 的数据处理详情，请参阅下方链接。',
+          body: '免费版在首次启动、后续冷启动或从后台返回前台时可能会展示 Google AdMob 开屏广告；此外，免费用户每天（按设备本地日期重置）最多可主动选择并完整观看 3 次激励广告来免费体验指定 Pro 功能，仅在收到奖励回调后解锁并扣除 1 次，若无可用广告、加载失败或提前关闭则不解锁且不扣次数。月度订阅在有效期内免广告，终身买断永久免广告。展示广告时，Google Mobile Ads SDK 可能依据设备设置与适用地区处理 IP 地址、设备标识符（如 IDFA，仅在你允许 App 追踪后）、粗略位置、广告展示与互动信息，以及诊断和性能数据。广告服务绝不会接收你导入的照片、相机画面、草稿或编辑内容。如遇到不当广告，可随时在应用内“设置 → 举报不当广告”向我们反馈。有关 Google 的数据处理详情，请参阅下方链接。',
         },
         {
           id: 'sharing',
@@ -74,7 +74,7 @@ export const pinchpicContent = {
         {
           id: 'choices',
           title: '你的权利与选择',
-          body: '你可以随时在 iOS“设置 → 隐私与安全性 → 跟踪”中管理 App 追踪授权，并在系统“设置”中管理照片与相机权限。在欧洲经济区、英国等适用地区，当需要提供广告隐私选项时，应用“设置”中会显示“广告隐私选择”入口，方便你随时调整广告同意偏好。你也可以随时清理本地草稿缓存、取消订阅或卸载应用。针对你主动发送的支持邮件，可通过下方邮箱请求查阅或删除。',
+          body: '你可以随时在 iOS“设置 → 隐私与安全性 → 跟踪”中管理 App 追踪授权，并在系统“设置”中管理照片与相机权限。在欧洲经济区、英国等适用地区，当需要提供广告隐私选项时，应用“设置”中会显示“广告隐私选择”入口，方便你随时调整广告同意偏好。你也可以在应用内删除单条草稿、清理临时导出缓存、举报不当广告、在 Apple 订阅设置中管理或取消订阅，或卸载应用。针对你主动发送的支持邮件，可通过下方邮箱请求查阅或删除。',
         },
         {
           id: 'changes',
@@ -105,17 +105,17 @@ export const pinchpicContent = {
         {
           id: 'daily-free-pro',
           question: '免费版可以体验 Pro 功能吗？',
-          answer: '可以。免费用户每天可免费体验 1 次 Pro 专属功能（包含 AI 智能防歪锁景、MP4 动效视频导出、Pro 创意模板、Pro 液化笔刷与高级动效模式），每日零点自动重置。升级 Pinchpic Pro 后可无限次使用全部功能并永久去广告。',
+          answer: '可以。免费用户每天（按设备本地日期重置）最多可免费体验 3 次指定 Pro 功能（包含 AI 智能防歪锁景、MP4 动效视频导出、Pro 创意模板、Pro 液化笔刷与高级动效模式）。每次体验需主动选择并完整观看 1 条激励广告，收到奖励后解锁；若无可用广告、加载失败或未看完即关闭，不会解锁也不会扣除次数。升级 Pinchpic Pro 后可无限次使用全部功能并免广告。',
         },
         {
           id: 'pricing-restore',
           question: '月订阅和终身买断有什么区别？如何恢复购买或取消订阅？',
-          answer: '月订阅按月灵活解锁全部 Pro 权益并可随时在 iPhone「设置 → Apple ID → 订阅」中取消；终身买断为一次性付费，永久拥有全部 Pro 功能、无任何自动续费且支持同 Apple ID 恢复购买及「家人共享」。更换手机或重装后，点击应用内「设置 → 恢复购买」即可找回已购权益。',
+          answer: '月订阅按月灵活解锁全部 Pro 权益、有效期内免广告，可随时在 iPhone「设置 → Apple ID → 订阅」中取消；终身买断为一次性付费，永久拥有全部 Pro 功能与永久免广告、无任何自动续费，支持同 Apple ID 恢复购买。注意：若你已开通月卡再购买终身买断，购买终身版不会自动取消原有月卡，请前往 Apple 订阅设置关闭月卡自动续费（不影响终身权益）。更换手机或重装后，点击应用内「设置 → 恢复购买」即可找回已购权益。',
         },
         {
           id: 'ads-removal',
-          question: '为什么免费版偶尔会出现开屏广告？如何关闭？',
-          answer: '为保障个人开发者持续维护与更新，免费版在首次安装后的冷启动冷却周期（至少间隔 4 小时）后可能展示一次开屏广告，绝不会在修图或导出过程中打断。升级 Pinchpic Pro（月卡或终身买断）后将立即永久移除全部广告。',
+          question: '免费版的广告机制是什么？如何关闭或举报不当广告？',
+          answer: '免费版在首次启动、后续启动或从后台返回前台时可能展示开屏广告，并在你主动选择体验 Pro 功能时展示激励广告；不会在修图过程中突然打断。月度订阅在有效期内免广告，终身买断永久免广告。如遇到不当、不适龄或异常广告，可随时在应用内「设置 → 举报不当广告」中提交反馈，我们会尽快屏蔽处理。',
         },
         {
           id: 'vision-lock',
@@ -144,7 +144,7 @@ export const pinchpicContent = {
     privacy: {
       title: 'Privacy Policy',
       summary: 'This policy explains how Pinchpic handles information when providing photo warping, liquify sculpting, optical FX, and motion video export features, and how you can control your privacy choices.',
-      effective: 'Effective December 10, 2026',
+      effective: 'Effective December 17, 2026',
       contents: 'On this page',
       sections: [
         {
@@ -165,17 +165,17 @@ export const pinchpicContent = {
         {
           id: 'storage',
           title: 'Local storage and retention',
-          body: 'Saved drafts, thumbnails, language and theme preferences, and daily free Pro trial counters are stored locally inside the app sandbox on your device until you clear draft cache in Settings, delete individual drafts, or uninstall the app. The developer cannot remotely view or access content stored on your device.',
+          body: 'Saved drafts, thumbnails, language and theme preferences, and daily free Pro trial counters are stored locally inside the app sandbox on your device. You can delete individual drafts from the drafts list or uninstall the app to remove local data. Tapping Settings → Clear Temporary Export Cache removes temporary export files only and keeps your drafts and daily trial count intact. The developer cannot remotely view or access content stored on your device.',
         },
         {
           id: 'purchases',
           title: 'In-App Purchases and subscriptions',
-          body: 'Pinchpic Pro is offered as a Monthly Subscription and a Lifetime One-Time Purchase, both processed securely through Apple App Store (StoreKit 2). We never receive or store your payment card details or billing address; the app only verifies anonymous entitlement status from Apple to unlock Pro features.',
+          body: 'Pinchpic Pro is offered as a Monthly Subscription and a Lifetime One-Time Purchase, both processed securely through Apple App Store (StoreKit 2). We never receive or store your payment card details or billing address; the app only verifies anonymous entitlement status from Apple to unlock Pro features. Buying Lifetime access does not automatically cancel an active monthly subscription—please turn off renewal in Apple Subscription Settings (canceling monthly will not affect Lifetime access).',
         },
         {
           id: 'ads',
           title: 'Advertising and third-party processing (Free tier only)',
-          body: 'Free-tier users may see occasional App Open ads delivered by Google AdMob after cooldown intervals to support ongoing development. Upgrading to Pinchpic Pro permanently removes all ads and disables ad requests. When ads are shown on the free tier, Google Mobile Ads SDK may process IP addresses, device identifiers (such as IDFA only if you grant App Tracking permission), ad impressions and interactions, and diagnostic data depending on device settings and region. Ad services never receive your photos, camera frames, drafts, or edits. See Google’s official disclosure below.',
+          body: 'Free-tier users may see Google AdMob App Open ads on first launch, subsequent launches, or when returning from the background. Free users may also opt in to watch up to 3 rewarded ads per local calendar day to unlock selected Pro features; access is granted and counted only after earning the reward, and load failures or early dismissals never deduct your quota. Monthly subscriptions remove ads while active; Lifetime purchase removes ads permanently. When ads are shown on the free tier, Google Mobile Ads SDK may process IP addresses, device identifiers (such as IDFA only if you grant App Tracking permission), coarse location, ad impressions and interactions, and diagnostic data depending on device settings and region. Ad services never receive your photos, camera frames, drafts, or edits. You can report inappropriate or broken ads anytime via Settings → Report an Ad. See Google’s official disclosure below.',
         },
         {
           id: 'sharing',
@@ -195,7 +195,7 @@ export const pinchpicContent = {
         {
           id: 'choices',
           title: 'Your rights and choices',
-          body: 'You can manage Photos, Camera, and App Tracking Transparency permissions in iOS Settings at any time. In applicable regions such as the EEA and UK, when ad privacy options are required, Pinchpic displays an “Ad Privacy Choices” entry in Settings so you can update your consent preferences at any time. You can also clear local draft cache, manage or cancel subscriptions in Apple ID Settings, or uninstall the app. For support emails you send us, you may request access or deletion via the email address below.',
+          body: 'You can manage Photos, Camera, and App Tracking Transparency permissions in iOS Settings at any time. In applicable regions such as the EEA and UK, when ad privacy options are required, Pinchpic displays an “Ad Privacy Choices” entry in Settings so you can update your consent preferences at any time. You can also delete individual drafts, clear temporary export files, report inappropriate ads in Settings, manage or cancel subscriptions in Apple ID Settings, or uninstall the app. For support emails you send us, you may request access or deletion via the email address below.',
         },
         {
           id: 'changes',
@@ -226,17 +226,17 @@ export const pinchpicContent = {
         {
           id: 'daily-free-pro',
           question: 'Can I try Pro features before purchasing?',
-          answer: 'Yes. Free users receive 1 complimentary Pro experience every calendar day across Vision BG Lock, MP4 Video Export, Pro templates, Pro brushes, and Pro motion modes. Upgrading to Pinchpic Pro unlocks unlimited access and removes all ads.',
+          answer: 'Yes. Free users can try selected Pro features up to 3 times per local calendar day (across Vision BG Lock, MP4 Video Export, Pro templates, Pro brushes, and Pro motion modes). Each use requires opting in to watch one rewarded ad and earning its reward. If no ad is available, loading fails, or you close early, the feature stays locked and no quota is used. Upgrading to Pinchpic Pro unlocks unlimited ad-free access.',
         },
         {
           id: 'pricing-restore',
           question: 'What is the difference between Monthly Pro and Lifetime Pro? How do I restore or cancel?',
-          answer: 'Monthly Pro is a flexible auto-renewing subscription you can cancel anytime in iPhone Settings → Apple ID → Subscriptions. Lifetime Pro is a one-time non-consumable purchase with permanent access, zero recurring fees, and Family Sharing support. To restore previous purchases on a new device, open Pinchpic → Settings → Restore Purchases.',
+          answer: 'Monthly Pro is a flexible auto-renewing subscription (ad-free while active) that you can cancel anytime in iPhone Settings → Apple ID → Subscriptions. Lifetime Pro is a one-time non-consumable purchase with permanent access, permanently ad-free, zero recurring fees, and Restore Purchases across your Apple ID devices. Note: buying Lifetime does not automatically cancel an existing monthly subscription—please turn off renewal in Apple Subscription Settings (canceling monthly will not affect your Lifetime access). To restore purchases on a new device, open Pinchpic → Settings → Restore Purchases.',
         },
         {
           id: 'ads-removal',
-          question: 'Why does the free tier show occasional App Open ads, and how do I remove them?',
-          answer: 'To support ongoing development, the free tier may show an occasional App Open ad with a 4-hour cooldown after initial launch—never during active editing or exporting. Upgrading to Monthly or Lifetime Pro permanently removes all ads.',
+          question: 'How do ads work on the free tier, and how can I remove or report an ad?',
+          answer: 'Free users may see Google AdMob App Open ads on first launch, later launches, or when returning from the background, plus opt-in Rewarded ads when choosing to unlock a daily Pro trial. Ads never interrupt active editing. Monthly subscriptions remove ads while active; Lifetime purchase removes ads permanently. To report an inappropriate or broken ad, go to Settings → Report an Ad.',
         },
         {
           id: 'vision-lock',
