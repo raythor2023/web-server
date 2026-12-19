@@ -26,8 +26,8 @@ const officialLabel = section === 'privacy'
   ? (isEnglish ? 'Official Privacy Policy' : '官方隐私政策')
   : (isEnglish ? 'Official Product Support' : '官方产品支持');
 const homeLabel = section === 'privacy'
-  ? (isEnglish ? 'Pinchpic Privacy Policy home' : '柔图 Pinchpic 隐私政策首页')
-  : (isEnglish ? 'Pinchpic Support home' : '柔图 Pinchpic 支持首页');
+  ? (isEnglish ? 'Pinchpic Privacy Policy home' : '捏个图 Pinchpic 隐私政策首页')
+  : (isEnglish ? 'Pinchpic Support home' : '捏个图 Pinchpic 支持首页');
 const privacyHighlights = isEnglish
   ? [
       ['Photos & Video', '100% on-device Metal GPU'],
@@ -46,12 +46,12 @@ const supportGuidance = isEnglish
     }
   : {
       title: '联系前建议',
-      body: '请注明柔图 Pinchpic 版本、iOS 版本、iPhone 型号、出现问题的功能和复现步骤，并在有帮助时附上截图。除非确有必要，请不要发送私人照片或敏感个人信息。',
+      body: '请注明捏个图 Pinchpic 版本、iOS 版本、iPhone 型号、出现问题的功能和复现步骤，并在有帮助时附上截图。除非确有必要，请不要发送私人照片或敏感个人信息。',
     };
 ---
 
 <BaseLayout
-  title={`${page.title} · ${isEnglish ? "Pinchpic" : "柔图 Pinchpic"}`}
+  title={`${page.title} · ${isEnglish ? "Pinchpic" : "捏个图 Pinchpic"}`}
   description={page.summary}
   lang={content.lang}
   skipLabel={content.skip}
@@ -60,7 +60,7 @@ const supportGuidance = isEnglish
     { lang: 'en', href: pinchpicPath(section, 'en') },
   ]}
   xDefaultPath={pinchpicPath(section, 'zh-Hans')}
-  productName={isEnglish ? "Pinchpic" : "柔图 Pinchpic"}
+  productName={isEnglish ? "Pinchpic" : "捏个图 Pinchpic"}
   iconPath={icon}
   socialImagePath={icon}
   socialImageWidth={1024}
@@ -78,7 +78,7 @@ const supportGuidance = isEnglish
     homeHref={pinchpicPath(section, locale)}
     section={section}
     appId="pinchpic"
-    productName={isEnglish ? "Pinchpic" : "柔图 Pinchpic"}
+    productName={isEnglish ? "Pinchpic" : "捏个图 Pinchpic"}
     descriptor="Metal Warp & Motion Studio"
     iconPath={icon}
   />
@@ -89,7 +89,7 @@ const supportGuidance = isEnglish
         <div class="legal-intro__inner">
           <div class="legal-intro__identity">
             <img src={icon} alt="" width="64" height="64" />
-            <div><span>{isEnglish ? 'Pinchpic' : '柔图 Pinchpic'}</span><span>{officialLabel}</span></div>
+            <div><span>{isEnglish ? 'Pinchpic' : '捏个图 Pinchpic'}</span><span>{officialLabel}</span></div>
           </div>
           <h1 id="pp-policy-title">{content.privacy.title}</h1>
           <p class="legal-intro__summary">{content.privacy.summary}</p>
@@ -127,7 +127,7 @@ const supportGuidance = isEnglish
         <div class="support-intro__inner">
           <div class="legal-intro__identity">
             <img src={icon} alt="" width="64" height="64" />
-            <div><span>{isEnglish ? 'Pinchpic' : '柔图 Pinchpic'}</span><span>{officialLabel}</span></div>
+            <div><span>{isEnglish ? 'Pinchpic' : '捏个图 Pinchpic'}</span><span>{officialLabel}</span></div>
           </div>
           <h1 id="pp-support-title">{content.support.title}</h1>
           <p>{content.support.summary}</p>
@@ -156,7 +156,7 @@ const supportGuidance = isEnglish
   <SiteFooter
     note={content.footer}
     htmlLang={content.lang}
-    productName={isEnglish ? "Pinchpic" : "柔图 Pinchpic"}
+    productName={isEnglish ? "Pinchpic" : "捏个图 Pinchpic"}
     copyrightName="Raythor Independent Developer"
     links={[{
       href: pinchpicPath(section === 'privacy' ? 'support' : 'privacy', locale),

@@ -22,14 +22,14 @@ export const pinchpicContent = {
     nav: { privacy: '隐私政策', support: '支持', language: '语言' },
     privacy: {
       title: '隐私政策',
-      summary: '本政策说明 柔图 Pinchpic 在提供图片变形、液化精修、光影色调与动效视频创作功能时如何处理信息，以及你可以如何管理相关数据与隐私偏好。',
+      summary: '本政策说明 捏个图 Pinchpic 在提供图片变形、液化精修、光影色调与动效视频创作功能时如何处理信息，以及你可以如何管理相关数据与隐私偏好。',
       effective: '生效日期：2026 年 12 月 17 日',
       contents: '本页内容',
       sections: [
         {
           id: 'operator',
           title: '运营者及适用范围',
-          body: '柔图 Pinchpic（以下简称“本应用”）由独立开发者 Raythor 提供。本政策适用于 Pinchpic iOS 应用及本网站的 Pinchpic 官方页面，说明我们处理信息的方式。如你对隐私有任何疑问，可通过本页末尾列出的邮箱联系我们。',
+          body: '捏个图 Pinchpic（以下简称“本应用”）由独立开发者 Raythor 提供。本政策适用于 Pinchpic iOS 应用及本网站的 Pinchpic 官方页面，说明我们处理信息的方式。如你对隐私有任何疑问，可通过本页末尾列出的邮箱联系我们。',
         },
         {
           id: 'information',
@@ -39,7 +39,7 @@ export const pinchpicContent = {
         {
           id: 'permissions',
           title: '设备权限说明',
-          body: '通过系统“照片”选择器导入图片时，应用仅获取你主动选取的单张图片，无需读取你的整个相册；将作品保存到相册时，应用会请求“仅添加照片”权限。相机权限仅在你主动点击拍照导入时使用。剪贴板读取仅在你点击粘贴按钮时触发。你可以在 iOS“设置 → 柔图 Pinchpic”中随时管理或撤销权限；拒绝某项权限仅影响对应功能，不影响其他创作体验。',
+          body: '通过系统“照片”选择器导入图片时，应用仅获取你主动选取的单张图片，无需读取你的整个相册；将作品保存到相册时，应用会请求“仅添加照片”权限。相机权限仅在你主动点击拍照导入时使用。剪贴板读取仅在你点击粘贴按钮时触发。你可以在 iOS“设置 → 捏个图 Pinchpic”中随时管理或撤销权限；拒绝某项权限仅影响对应功能，不影响其他创作体验。',
         },
         {
           id: 'storage',
@@ -49,7 +49,7 @@ export const pinchpicContent = {
         {
           id: 'purchases',
           title: '应用内购买与订阅结算',
-          body: '柔图 Pinchpic Pro 提供月度订阅与终身买断两种方案，所有购买、续订、恢复购买及退款均通过 Apple App Store（StoreKit 2）安全处理。开发者不会获取或存储你的银行卡号、支付密码或账单地址，仅接收 Apple 提供的匿名交易验证状态以解锁 Pro 权益。如你已开通月度订阅并升级终身买断，购买终身版不会自动取消原有月度订阅，请前往 Apple 订阅设置关闭自动续费，取消月卡不影响终身权益。',
+          body: '捏个图 Pinchpic Pro 提供月度订阅与终身买断两种方案，所有购买、续订、恢复购买及退款均通过 Apple App Store（StoreKit 2）安全处理。开发者不会获取或存储你的银行卡号、支付密码或账单地址，仅接收 Apple 提供的匿名交易验证状态以解锁 Pro 权益。如你已开通月度订阅并升级终身买断，购买终身版不会自动取消原有月度订阅，请前往 Apple 订阅设置关闭自动续费，取消月卡不影响终身权益。',
         },
         {
           id: 'ads',
@@ -91,7 +91,7 @@ export const pinchpicContent = {
       contactAction: '发送隐私问题邮件',
     },
     support: {
-      title: '柔图 Pinchpic 支持',
+      title: '捏个图 Pinchpic 支持',
       summary: '使用指南、会员订阅说明、常见问题与开发者反馈渠道。',
       contactTitle: '需要帮助？写邮件给我们',
       contactBody: '如遇闪退、导出异常、恢复购买问题或功能建议，请注明 Pinchpic 版本、iPhone 型号与 iOS 版本并附简要复现步骤，我们会尽快回复。',
@@ -125,14 +125,14 @@ export const pinchpicContent = {
         {
           id: 'export-photos',
           question: '导出的照片或视频没有出现在相册怎么办？',
-          answer: '请检查 iPhone「设置 → 柔图 → 照片」是否已允许“仅添加照片”。你也可以直接在导出完成页点击「系统分享」按钮一键保存到相册或发送到微信、小红书等平台。',
+          answer: '请检查 iPhone「设置 → 捏个图 → 照片」是否已允许“仅添加照片”。你也可以直接在导出完成页点击「系统分享」按钮一键保存到相册或发送到微信、小红书等平台。',
         },
       ],
       privacyTitle: '隐私与数据保护',
       privacyBody: '了解本地 GPU 图像处理、设备权限、StoreKit 2 支付与广告服务的详细说明。',
       privacyAction: '阅读官方隐私政策',
     },
-    footer: '柔图 Pinchpic · 本地 GPU 创意变形与动效工作室',
+    footer: '捏个图 Pinchpic · 本地 GPU 创意变形与动效工作室',
     ...shared,
   },
   en: {
