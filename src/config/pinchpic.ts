@@ -23,7 +23,7 @@ export const pinchpicContent = {
     privacy: {
       title: '隐私政策',
       summary: '本政策说明 捏个图 Pinchpic 在提供图片变形、液化精修、光影色调与动效视频创作功能时如何处理信息，以及你可以如何管理相关数据与隐私偏好。',
-      effective: '生效日期：2026 年 12 月 17 日',
+      effective: '生效日期：2026 年 12 月 19 日',
       contents: '本页内容',
       sections: [
         {
@@ -54,7 +54,7 @@ export const pinchpicContent = {
         {
           id: 'ads',
           title: '广告及第三方处理（仅免费版）',
-          body: '免费版在首次启动、后续冷启动或从后台返回前台时可能会展示 Google AdMob 开屏广告；此外，免费用户每天（按设备本地日期重置）最多可主动选择并完整观看 3 次激励广告来免费体验指定 Pro 功能，仅在收到奖励回调后解锁并扣除 1 次，若无可用广告、加载失败或提前关闭则不解锁且不扣次数。月度订阅在有效期内免广告，终身买断永久免广告。展示广告时，Google Mobile Ads SDK 可能依据设备设置与适用地区处理 IP 地址、设备标识符（如 IDFA，仅在你允许 App 追踪后）、粗略位置、广告展示与互动信息，以及诊断和性能数据。广告服务绝不会接收你导入的照片、相机画面、草稿或编辑内容。如遇到不当广告，可随时在应用内“设置 → 举报不当广告”向我们反馈。有关 Google 的数据处理详情，请参阅下方链接。',
+          body: '中国大陆用户每天可直接免费体验指定 Pro 功能 3 次，不展示开屏广告或激励广告。地区以 App Store 店面为准，无法获取时使用设备地区。其他地区的免费版在首次启动、后续冷启动或从后台返回前台时可能会展示 Google AdMob 开屏广告；此外，免费用户每天（按设备本地日期重置）最多可主动选择并完整观看 3 次激励广告来免费体验指定 Pro 功能，仅在收到奖励回调后解锁并扣除 1 次，若无可用广告、加载失败或提前关闭则不解锁且不扣次数。月度订阅在有效期内免广告，终身买断永久免广告。展示广告时，Google Mobile Ads SDK 可能依据设备设置与适用地区处理 IP 地址、设备标识符（如 IDFA，仅在你允许 App 追踪后）、粗略位置、广告展示与互动信息，以及诊断和性能数据。广告服务绝不会接收你导入的照片、相机画面、草稿或编辑内容。如遇到不当广告，可随时在应用内“设置 → 举报不当广告”向我们反馈。有关 Google 的数据处理详情，请参阅下方链接。',
         },
         {
           id: 'sharing',
@@ -105,7 +105,7 @@ export const pinchpicContent = {
         {
           id: 'daily-free-pro',
           question: '免费版可以体验 Pro 功能吗？',
-          answer: '可以。免费用户每天（按设备本地日期重置）最多可免费体验 3 次指定 Pro 功能（包含 AI 智能防歪锁景、MP4 动效视频导出、Pro 创意模板、Pro 液化笔刷与高级动效模式）。每次体验需主动选择并完整观看 1 条激励广告，收到奖励后解锁；若无可用广告、加载失败或未看完即关闭，不会解锁也不会扣除次数。升级 Pinchpic Pro 后可无限次使用全部功能并免广告。',
+          answer: '可以。免费用户每天（按设备本地日期重置）最多可免费体验 3 次指定 Pro 功能（包含 AI 智能防歪锁景、MP4 动效视频导出、Pro 创意模板、Pro 液化笔刷与高级动效模式）。在中国大陆，点“免费体验”即可使用，无需观看广告。其他地区每次体验需主动选择并完整观看 1 条激励广告，收到奖励后解锁；若无可用广告、加载失败或未看完即关闭，不会解锁也不会扣除次数。升级 Pinchpic Pro 后可无限次使用全部功能并免广告。',
         },
         {
           id: 'pricing-restore',
@@ -115,7 +115,7 @@ export const pinchpicContent = {
         {
           id: 'ads-removal',
           question: '免费版的广告机制是什么？如何关闭或举报不当广告？',
-          answer: '免费版在首次启动、后续启动或从后台返回前台时可能展示开屏广告，并在你主动选择体验 Pro 功能时展示激励广告；不会在修图过程中突然打断。月度订阅在有效期内免广告，终身买断永久免广告。如遇到不当、不适龄或异常广告，可随时在应用内「设置 → 举报不当广告」中提交反馈，我们会尽快屏蔽处理。',
+          answer: '中国大陆用户每天可直接免费体验指定 Pro 功能 3 次，不展示开屏广告或激励广告。地区以 App Store 店面为准，无法获取时使用设备地区。其他地区的免费版在首次启动、后续启动或从后台返回前台时可能展示开屏广告，并在你主动选择体验 Pro 功能时展示激励广告；不会在修图过程中突然打断。月度订阅在有效期内免广告，终身买断永久免广告。如遇到不当、不适龄或异常广告，可随时在应用内「设置 → 举报不当广告」中提交反馈，我们会尽快屏蔽处理。',
         },
         {
           id: 'vision-lock',
@@ -144,7 +144,7 @@ export const pinchpicContent = {
     privacy: {
       title: 'Privacy Policy',
       summary: 'This policy explains how Pinchpic handles information when providing photo warping, liquify sculpting, optical FX, and motion video export features, and how you can control your privacy choices.',
-      effective: 'Effective December 17, 2026',
+      effective: 'Effective December 19, 2026',
       contents: 'On this page',
       sections: [
         {
@@ -175,7 +175,7 @@ export const pinchpicContent = {
         {
           id: 'ads',
           title: 'Advertising and third-party processing (Free tier only)',
-          body: 'Free-tier users may see Google AdMob App Open ads on first launch, subsequent launches, or when returning from the background. Free users may also opt in to watch up to 3 rewarded ads per local calendar day to unlock selected Pro features; access is granted and counted only after earning the reward, and load failures or early dismissals never deduct your quota. Monthly subscriptions remove ads while active; Lifetime purchase removes ads permanently. When ads are shown on the free tier, Google Mobile Ads SDK may process IP addresses, device identifiers (such as IDFA only if you grant App Tracking permission), coarse location, ad impressions and interactions, and diagnostic data depending on device settings and region. Ad services never receive your photos, camera frames, drafts, or edits. You can report inappropriate or broken ads anytime via Settings → Report an Ad. See Google’s official disclosure below.',
+          body: 'In China mainland, you can try selected Pro features three times a day without app open or rewarded ads. We use the App Store storefront, falling back to the device region when unavailable. In other regions, free-tier users may see Google AdMob App Open ads on first launch, subsequent launches, or when returning from the background. In those regions, free users may also opt in to watch up to 3 rewarded ads per local calendar day to unlock selected Pro features; access is granted and counted only after earning the reward, and load failures or early dismissals never deduct your quota. Monthly subscriptions remove ads while active; Lifetime purchase removes ads permanently. When ads are shown on the free tier, Google Mobile Ads SDK may process IP addresses, device identifiers (such as IDFA only if you grant App Tracking permission), coarse location, ad impressions and interactions, and diagnostic data depending on device settings and region. Ad services never receive your photos, camera frames, drafts, or edits. You can report inappropriate or broken ads anytime via Settings → Report an Ad. See Google’s official disclosure below.',
         },
         {
           id: 'sharing',
@@ -226,7 +226,7 @@ export const pinchpicContent = {
         {
           id: 'daily-free-pro',
           question: 'Can I try Pro features before purchasing?',
-          answer: 'Yes. Free users can try selected Pro features up to 3 times per local calendar day (across Vision BG Lock, MP4 Video Export, Pro templates, Pro brushes, and Pro motion modes). Each use requires opting in to watch one rewarded ad and earning its reward. If no ad is available, loading fails, or you close early, the feature stays locked and no quota is used. Upgrading to Pinchpic Pro unlocks unlimited ad-free access.',
+          answer: 'Yes. Free users can try selected Pro features up to 3 times per local calendar day (across Vision BG Lock, MP4 Video Export, Pro templates, Pro brushes, and Pro motion modes). In China mainland, choose “Try for free” to use a trial without an ad. In other regions, each use requires opting in to watch one rewarded ad and earning its reward. If no ad is available, loading fails, or you close early, the feature stays locked and no quota is used. Upgrading to Pinchpic Pro unlocks unlimited ad-free access.',
         },
         {
           id: 'pricing-restore',
@@ -236,7 +236,7 @@ export const pinchpicContent = {
         {
           id: 'ads-removal',
           question: 'How do ads work on the free tier, and how can I remove or report an ad?',
-          answer: 'Free users may see Google AdMob App Open ads on first launch, later launches, or when returning from the background, plus opt-in Rewarded ads when choosing to unlock a daily Pro trial. Ads never interrupt active editing. Monthly subscriptions remove ads while active; Lifetime purchase removes ads permanently. To report an inappropriate or broken ad, go to Settings → Report an Ad.',
+          answer: 'In China mainland, you can try selected Pro features three times a day without app open or rewarded ads. We use the App Store storefront, falling back to the device region when unavailable. In other regions, free users may see Google AdMob App Open ads on first launch, later launches, or when returning from the background, plus opt-in Rewarded ads when choosing to unlock a daily Pro trial. Ads never interrupt active editing. Monthly subscriptions remove ads while active; Lifetime purchase removes ads permanently. To report an inappropriate or broken ad, go to Settings → Report an Ad.',
         },
         {
           id: 'vision-lock',
